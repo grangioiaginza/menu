@@ -1,5 +1,5 @@
 {
-  "courseName": "クリスマスBコース",
+  "courseName": "Natale 2026 VIP Room",
   "dishes": [
     {
       "category": "Amuse",
@@ -83,11 +83,11 @@
     },
     {
       "category": "Dolce",
-      "title": "クリスマスドルチェ",
       "desc": "",
       "isPrefix": false,
+      "options": [],
       "selectCount": 1,
-      "options": []
+      "title": "クリスマスドルチェ"
     }
   ],
   "price": 30000
