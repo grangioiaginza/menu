@@ -1,5 +1,5 @@
 {
-  "courseName": "クリスマスAコース",
+  "courseName": "Natale 2026",
   "dishes": [
     {
       "category": "Amuse",
@@ -33,11 +33,11 @@
     },
     {
       "category": "Dolce",
-      "title": "クリスマスドルチェ",
       "desc": "",
       "isPrefix": false,
+      "options": [],
       "selectCount": 1,
-      "options": []
+      "title": "クリスマスドルチェ"
     }
   ],
   "price": 25000
